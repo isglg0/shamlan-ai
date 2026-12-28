@@ -9,6 +9,8 @@ struct ContentView: View {
         TabView {
             ChatView()
                 .tabItem { Label("الدردشة", systemImage: "bubble.left.and.bubble.right.fill") }
+            ShamlanLinksView()
+                .tabItem { Label("بوتات شملان", systemImage: "paperplane.fill") }
             ToolsView()
                 .tabItem { Label("الأدوات", systemImage: "wrench.and.screwdriver.fill") }
             AboutView()
