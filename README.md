@@ -46,3 +46,4 @@
 - المشروع SwiftUI ويتولّد بـ XcodeGen من `project.yml`.
 
 حقوق شملان © يوزر تلجرام @isglg0 | قناة تلجرام @xrsm7
+
